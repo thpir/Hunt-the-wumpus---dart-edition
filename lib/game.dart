@@ -1,6 +1,7 @@
 import 'dart:io';
 import 'dart:math';
 
+import 'package:hunt_the_wumpus/artwork.dart';
 import 'package:hunt_the_wumpus/maze.dart';
 
 enum Action { shoot, move }
@@ -29,6 +30,7 @@ class Game {
   }
 
   void _startGame() {
+    print(wumpusArt);
     stdout.write('>>>>>> Press enter to start <<<<<<');
     stdin.readLineSync();
     _gameOver = false;
